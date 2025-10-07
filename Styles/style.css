@@ -1,0 +1,514 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+
+.fondo-arriba{
+    background-image: url(/assets/images/background.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 850px;
+}
+
+.fondo-lista-header{
+    background: #2C2C2C;
+    width: 100%;
+    height: 110px; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.contenido-header{
+    color: #ffff;
+    width: 500px;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-left: 40px;
+}
+
+.title-header{
+    font-family: arial;
+    font-size: 44px;
+    width: 500px;
+    font-weight: 100;
+
+}
+
+.texto-header{
+    width: 480px;
+    text-wrap: left;
+    margin-top: 15px;
+    font-family: arial;
+    font-size: 34px;
+}
+
+.box-bottom-header{
+    margin-top: 30px;
+}
+
+.boton-header{
+    width: 300px; 
+    height: 50px;
+    color: white; 
+    background: #FF6309;
+    border: none;
+    border-radius: 4px;
+    font-family: arial;
+    font-size: 26px;
+}   
+
+
+.fondo-primera-parte{
+    width: 100%;
+    background: #FF6309; 
+    height: 900px;
+}
+
+.title-primera-parte-center{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: arial;
+    padding-top: 40px;
+}
+
+.title-primera-parte{
+    font-size: 28px;
+}
+
+.texto-title-primera-parte{
+    text-align: center;
+    width: 500px; 
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.cartas-flex{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.fondo1-cartas{
+    margin-top: 130px;
+    background-image: url(../assets/images/pic01.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-clip: border-box;
+    width: 350px;
+    height: 520px; 
+    display: flex;
+    align-items: flex-end;  
+}
+
+.fondo-contenido-cartas1{
+    width: 100%;
+    height: 196px;
+    background: #2C2C2C;
+}
+
+.title-cartas1{
+    padding-top: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: arial;
+    font-size: 34px;
+}
+
+.texto-cartas1{
+    color: white;
+    width: 345px;
+    text-align: center;
+    font-family: arial;
+    font-size: 26px;
+}
+
+.fondo2-cartas{
+    background: url(../assets/images/pic02.png);
+    margin-top: 130px;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-clip: border-box;
+    width: 350px;
+    height: 520px; 
+    display: flex;
+    align-items: flex-end;
+}
+
+.fondo3-cartas{
+    background: url(../assets/images/pic03.png);
+    margin-top: 130px;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-clip: border-box;
+    width: 350px;
+    height: 520px; 
+    display: flex;
+    align-items: flex-end;
+}
+
+.fondo-segunda-parte{
+    background: #2C2C2C;
+    width: 100%; 
+    height: 850px;
+}
+
+.flex-titulo2{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.title-segunda-parte{
+    color: white;
+    font-family: Oswald;
+    font-size: 40px;
+    padding-top: 70px;
+}
+
+.texto-title-segunda-parte{
+    width: 650px;
+}
+
+.texto-title-segunda-parte p{
+    font-family: Montserrat;
+    font-size: 26px;
+    text-align: center;
+    color: #ffff;
+}
+
+.precios-flex{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.precio1-fondo{
+    margin-top: 50px;
+    background: #FF6309;
+    width: 350px;
+    height: 480px; 
+    box-sizing: border-box;
+    border-radius: 7px;
+}
+
+.box-imagen-precio1{
+    text-align: center;
+    padding-top: 80px;
+}
+
+.title-precio1{
+    padding-top: 40px;
+    text-align: center;
+}
+
+.title-precio1 h3{
+    font-family: Oswald;
+    color: white;
+    font-size: 38px; 
+}
+
+.texto-precio1{ 
+    text-align: center;
+    width: 350px; 
+}
+
+.texto-precio1 p{
+    color: #FFff;
+    font-family: Montserrat;
+    font-size: 22px;
+}
+
+
+.box-botom-precio1{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.box-botom-precio1 button{
+    width: 300px;
+    height: 60px;
+    color: #ffff;
+    background: #2C2C2C;
+    border: none;
+    border-radius: 5px;
+    font-family: Oswald;
+    font-size: 24px;
+}
+
+footer{
+    background: #FF6309;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.texto-footer{
+    font-family: arial;
+    color: #ffff;
+    font-size: 22px;
+}
+
+@media(max-width: 1279px){
+    body{
+        width: 100%;
+    }
+
+    header{
+        width: 100%;
+    }
+
+    footer{
+        width: 100%;
+    }
+     
+    .cartas-flex{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .fondo-primera-parte{
+        height: 1530px;
+    }
+
+    .fondo-segunda-parte{
+        height: 1450px;
+    }
+    .precios-flex{
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 920px){
+    body{
+        width: 100%;
+    }
+
+    header{
+        width: 100%;
+    }
+
+    footer{
+        width: 100%;
+    }
+
+    .fondo-arriba{
+        background-position: right, top;
+    }
+}
+
+@media(max-width: 768px){
+    body{
+        width: 100%;
+    }
+
+    header{
+        width: 100%;
+    }
+
+    footer{
+        width:100%;
+    }
+    .fondo-arriba{
+        background-position: right;
+     }
+    
+    .contenido-header{
+        width: 350px;
+        margin-left: 20px; 
+    
+    }  
+
+    .title-header{
+        font-size: 34px;
+        width: 200px;
+    }  
+
+    .texto-header{ 
+        font-size: 24px;
+        width: 435px;
+    }
+
+    .fondo-primera-parte{
+        height: 2200px;
+    }
+
+    .title-primera-parte-center{
+        width: 100%;
+    }
+
+    .texto-title-primera-parte{
+        width: 400px;
+    }
+
+    .texto-title-primera-parte{
+        font-size: 24px; 
+    }
+
+    .fondo-segunda-parte{
+        height: 2000px;
+    }
+
+    .texto-title-segunda-parte{
+        width: 350px;
+    }
+
+    .texto-title-segunda-parte p{
+        font-size: 20px; 
+    }
+}
+
+@media(max-width: 480px){
+    body{
+        width: 100%;
+    }
+
+    header{
+        width: 100%;
+    }
+
+    footer{
+        width: 100%;
+    }
+
+    .fondo-arriba{
+        background-position: center;
+    }
+
+    .contenido-header{
+        margin-left: 10px; 
+        width: 250px;
+    }
+
+
+    .title-header{
+        font-size: 24px;
+    }
+
+    .texto-header{
+        font-size: 20px;
+        width: 300px;
+    }
+
+    .boton-header{
+        width: 200px;
+        height: 40px;
+        font-size: 24px; 
+    }
+    
+    .texto-title-primera-parte{
+        font-size: 24px;
+        width: 250px;
+    }
+
+    .fondo1-cartas{
+        width: 250px;
+    }
+    .fondo2-cartas{
+        width: 250px;
+    }
+    .fondo3-cartas{
+        width: 250px;
+    }
+
+    .fondo-contenido-cartas1{
+    width: 100%;
+    height: 196px;
+    background: #2C2C2C;
+    }
+
+    .title-cartas1{
+    padding-top: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: arial;
+    font-size: 26px;
+    }
+
+    .texto-cartas1{
+    color: white;
+    width: 250px;
+    text-align: center;
+    font-family: arial;
+    font-size: 16px; 
+    } 
+
+    .precio1-fondo{
+    margin-top: 50px;
+    background: #FF6309;
+    width: 200px;
+    height: 480px; 
+    box-sizing: border-box;
+    border-radius: 7px;
+    }
+
+    .box-imagen-precio1{
+    text-align: center;
+    padding-top: 80px;
+    }
+
+    .title-precio1{
+    padding-top: 40px;
+    text-align: center;
+    font-size: 20px;
+    }
+
+    .title-precio1 h3{
+    font-family: Oswald;
+    color: white;
+    font-size: 30px; 
+    }
+
+    .texto-precio1{ 
+    text-align: center;
+    width: 200px; 
+    }
+
+    .texto-precio1 p{
+    color: #FFff;
+    font-family: Montserrat;
+    font-size: 16px;
+    }
+
+
+    .box-botom-precio1{
+    margin-top: 30px;   
+    text-align: center;
+    }
+
+    .box-botom-precio1 button{
+    width: 170px;
+    height: 50px;
+    color: #ffff;
+    background: #2C2C2C;
+    border: none;
+    border-radius: 5px;
+    font-family: Oswald;
+    font-size: 24px;
+    }
+
+    .texto-footer{
+    font-size: 18px;
+    width: 250px;
+    }
+
+}
